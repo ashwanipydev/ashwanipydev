@@ -1,256 +1,121 @@
-# Ashwani Pandey | DevOps Engineer
+::: {align="center"}
+# Ashwani Pandey
 
-**📍 India** | **💼 DevOps Engineer (Backend → DevOps Transition)**
+**Backend Engineer · DevOps · AI Engineering**
 
----
+Building reliable backend systems, automating infrastructure, and
+exploring practical AI-powered applications.
 
-## EXECUTIVE SUMMARY
+[GitHub](https://github.com/ashwanipydev) ·
+[LinkedIn](https://www.linkedin.com/) ·
+[Email](mailto:your-email@example.com)
+:::
 
-**Results-driven DevOps Engineer** with 🎯 **full-stack infrastructure ownership** mindset. Transitioning from backend engineering (Java/Spring Boot) to production-grade DevOps practices including CI/CD automation, containerization, infrastructure reliability, and operational excellence.
+------------------------------------------------------------------------
 
-**Core Philosophy:**
-- ✅ **Shift-left**: Automate everything from code commit to production
-- ✅ **Infrastructure as Code (IaC)**: Reproducible, version-controlled deployments
-- ✅ **Observability**: Metrics → Logs → Traces → Actionable insights
-- ✅ **Reliability**: Redundancy, health checks, graceful degradation
-- ✅ **Security**: Defense in depth, secrets management, least privilege
+## About
 
-**Hands-on Experience:** Application lifecycle management (build → deploy → monitor → optimize), microservices orchestration, production troubleshooting, and infrastructure automation.
+I am a software engineer focused on backend development and
+production-oriented application engineering. My work includes designing
+REST APIs, integrating payment workflows, working with relational
+databases, and deploying multi-service applications.
 
----
+I am currently expanding my engineering skill set across DevOps, cloud
+infrastructure, and agentic AI.
 
-## INFRASTRUCTURE & DEPLOYMENT ARCHITECTURE
+-   Backend development with **Java and Spring Boot**
+-   Frontend development with **React** and **Angular**
+-   Data and caching with **SQL Server, PostgreSQL, MongoDB, and Redis**
+-   Application delivery with **Linux, Docker, and CI/CD**
+-   Exploring **Python, RAG, and agentic AI systems**
 
-<p align="center">
-  <img src="assets/cicd-pipeline.png" alt="CI/CD Pipeline: Code → Build → Test → Container → Registry → Deploy → Monitor" width="700" height="500"/>
-</p>
+## Technology Stack
 
-**Pipeline Principle:** Single source of truth (Git) → Automated builds → Immutable artifacts → Orchestrated deployments
+**Backend**
 
----
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring
+Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-## TECHNICAL COMPETENCIES
+**Frontend**
 
-### 🐧 Linux & System Administration
-- **Distributions:** Ubuntu, CentOS (RHEL-based)
-- **Process Management:** systemd, service lifecycle, resource constraints
-- **System Monitoring:** `journalctl`, `dmesg`, `top`, `ps`, `netstat`
-- **Log Aggregation & Analysis:** Application logs, system logs, structured logging
-- **File Systems & Permissions:** ACLs, ownership, security hardening
-- **Kernel Parameters:** Performance tuning, network stack optimization
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-### 🐳 Containerization & Orchestration
-- **Docker:** Multi-stage builds, image optimization, registry management
-- **Docker Compose:** Multi-container application orchestration, networking, volumes
-- **Container Security:** Image scanning, minimal base images, runtime policies
-- **Microservices Deployment:** Service discovery, inter-service communication
-- **Kubernetes (Foundational):** Pod concepts, deployment manifests, service networking
+**Databases and Messaging**
 
-### 🔄 CI/CD & Automation
-- **Git & Version Control:** Feature branches, PRs, semantic versioning, tagging
-- **GitHub Actions:** Workflow automation, Matrix builds, conditional execution, secrets management
-- **Pipeline Design:** Blue-green deployments, canary releases, rollback strategies
-- **Build Optimization:** Caching, parallel execution, artifact management
-- **Infrastructure Automation:** Scripting, templating, idempotency
+![Microsoft SQL
+Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-### 🌐 Networking & Web Services
-- **Reverse Proxies:** Nginx (routing, load balancing, SSL termination)
-- **SSL/TLS:** Certificate lifecycle, Let's Encrypt, certificate pinning
-- **Network Security:** Firewalls, security groups, network policies
-- **Load Balancing:** Round-robin, health checks, session persistence
-- **API Gateway Concepts:** Rate limiting, authentication, request routing
+**DevOps and Tools**
 
-### ☁️ Cloud Infrastructure (AWS Focused)
-- **Compute:** EC2 (instance types, scaling, auto-recovery)
-- **Networking:** Security Groups, NACLs, VPC design
-- **IAM:** Role-based access, service principals, least privilege
-- **Storage:** EBS volumes, snapshots, optimization
-- **Cost Optimization:** Reserved instances, spot instances, cost analysis
-- **Infrastructure as Code (IaC):** CloudFormation/Terraform concepts
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=222222)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub
+Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
-### 📊 Observability & Monitoring
-- **Metrics:** Collection, aggregation, alerting thresholds
-- **Logging:** Centralized logging, structured logs, log parsing
-- **Tracing:** Distributed tracing concepts, request correlation
-- **Health Checks:** Readiness probes, liveness probes, graceful shutdown
-- **Performance Baselines:** SLOs, SLIs, error budgets
+## Selected Engineering Work
 
-### 🔐 Security & Compliance
-- **Secrets Management:** Environment variables, secret stores, rotation
-- **Access Control:** RBAC, network segmentation, audit logging
-- **Container Security:** Image scanning, runtime security
-- **Vulnerability Management:** Patch management, dependency scanning
-- **Compliance Basics:** Audit trails, change tracking
+### HRMS and Attendance Platform
 
----
+Microservices-based HR and attendance workflows, including attendance
+processing, rectification and approval flows, kiosk operations, and
+dashboards.
 
-## BACKEND ENGINEERING (DevOps Context)
+**Focus:** Spring Boot · REST APIs · SQL Server · Redis · React
 
-**Why Backend Matters in DevOps:** Understanding application design is critical for:
-- ✅ Building efficient deployment pipelines
-- ✅ Setting appropriate health check thresholds
-- ✅ Designing graceful shutdown sequences
-- ✅ Optimizing resource allocation (CPU, memory)
-- ✅ Implementing proper error handling & observability
+### Payment Integrations
 
-### Application Development
-- **Language:** Java 17 (modern runtime, features, performance)
-- **Framework:** Spring Boot (12-factor app principles, actuators, profiles)
-- **Security:** Spring Security, JWT tokens, OAuth2 concepts
-- **API Design:** RESTful services, versioning, documentation
-- **Architecture:** Microservices, domain-driven design, event-driven patterns
+Payment workflow development, including order creation, payment
+verification, webhook handling, and gateway integration.
 
-### Data Layer
-- **Relational:** PostgreSQL (ACID compliance, replication, backups)
-- **NoSQL:** MongoDB (scalability, schema flexibility)
-- **Caching:** Redis (session storage, distributed caching, pub/sub)
+**Focus:** Spring Boot · Razorpay · SBIePay · React
 
----
+### Smart HR Assistant
 
-## PRODUCTION EXPERIENCE & CASE STUDIES
+Exploration of document-grounded question answering over HR policy
+documents using retrieval and vector storage.
 
-### 🏢 HR & Attendance Management System (Multi-Tier Architecture)
-**Challenge:** Scale multiple microservices reliably on limited infrastructure
+**Focus:** Python · LLM APIs · RAG · ChromaDB
 
-**Solution:**
-- **Architecture:** Microservices (Auth, Attendance, Analytics) with service discovery
-- **Containerization:** Multi-stage Docker builds for Spring Boot apps
-- **Orchestration:** Docker Compose for local dev, single-VM deployment for prod
-- **Data Layer:** PostgreSQL (transactional), MongoDB (audit logs), Redis (session cache)
-- **Web Layer:** Nginx reverse proxy with SSL termination, load balancing
-- **Deployment:** Automated build → push to registry → systemd service restart
-- **Monitoring:** Health checks, structured logging, graceful shutdown handling
-- **Security:** JWT authentication, SSL/TLS, environment-specific secrets
+### Application Deployment
 
-**DevOps Outcomes:**
-- ✅ Zero-downtime deployments (blue-green strategy)
-- ✅ Automated environment provisioning (dev/UAT/prod)
-- ✅ Centralized logging for troubleshooting
+Containerized multi-service application environments and Linux-based
+deployment workflows, with an emphasis on practical hosting constraints
+and maintainability.
 
-### 🔑 JWT Authentication Service (12-Factor Principles)
-**Challenge:** Build a reusable, container-native auth service
+**Focus:** Docker Compose · Linux · Spring Boot · React · Databases
 
-**Implementation:**
-- **Stateless Design:** JWT tokens, no session state on server
-- **Configuration Management:** Environment-driven config (no hardcoding)
-- **Containerization:** Minimal Alpine image, health check endpoint
-- **Service Management:** systemd integration, auto-restart, resource limits
-- **Security:** Token expiration, refresh token rotation, secure storage
-- **Scaling:** Horizontally scalable (no server-side sessions)
+## Currently Exploring
 
-### 🛠️ Infrastructure Automation
-**Operational Model:**
-- Multiple Spring Boot services (auth, business logic, reporting) on single VM
-- Reverse proxy (Nginx) handling TLS termination and routing
-- Per-service systemd units with dependency management
-- Automated log collection and analysis
-- Environment parity (dev mimics prod configuration)
-- Documented runbooks for common troubleshooting scenarios
+-   Cloud infrastructure and AWS fundamentals
+-   Linux administration, networking, and shell scripting
+-   CI/CD pipelines and infrastructure automation
+-   Terraform and container orchestration
+-   Agentic AI, LangChain, LangGraph, and retrieval-augmented generation
 
-**Key Learning:** Infrastructure is code—reproducibility, auditability, and consistency are non-negotiable.
+## GitHub Activity
 
----
+::: {align="center"}
+[![Ashwani's GitHub
+stats](https://github-readme-stats.vercel.app/api?username=ashwanipydev&show_icons=true&hide_border=true&theme=transparent)](https://github.com/ashwanipydev)
 
-## LEARNING ROADMAP (2026 & Beyond)
+[![Top
+Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashwanipydev&layout=compact&hide_border=true&theme=transparent)](https://github.com/ashwanipydev)
+:::
 
-### Q1 2026: Advanced CI/CD & Infrastructure as Code
-- [ ] Terraform/CloudFormation: Infrastructure provisioning and versioning
-- [ ] Helm Charts: Kubernetes package management and templating
-- [ ] Advanced GitHub Actions: Environments, approval workflows, deployment tracking
-- [ ] Secrets Management: HashiCorp Vault, AWS Secrets Manager
+------------------------------------------------------------------------
 
-### Q2 2026: Container Orchestration & Platform Engineering
-- [ ] Kubernetes Core: Deployments, StatefulSets, DaemonSets, Jobs
-- [ ] Service Mesh (Istio basics): Traffic management, security policies, observability
-- [ ] ConfigMaps and Secrets: Configuration management at scale
-- [ ] Persistent Volumes: Storage orchestration, backup strategies
-
-### Q3 2026: Observability & SRE Fundamentals
-- [ ] Prometheus: Metrics collection and alerting
-- [ ] Grafana: Visualization and dashboarding
-- [ ] ELK Stack: Centralized logging at enterprise scale
-- [ ] Distributed Tracing: Jaeger/Zipkin implementation
-- [ ] SLO/SLI Framework: Reliability metrics and error budgets
-
-### Q4 2026: Cloud Architecture & AWS Specialization
-- [ ] AWS Solutions Architect Associate: Core services and best practices
-- [ ] Auto Scaling: EC2, RDS, DynamoDB, Lambda
-- [ ] Disaster Recovery: Multi-region, backup strategies, RTO/RPO
-- [ ] Cost Optimization: Reserved instances, spot instances, cost allocation
-- [ ] AWS DevOps Engineer Professional: Advanced pipeline and infrastructure patterns
-
-**Certification Goals:** AWS Solutions Architect → AWS DevOps Engineer
-
----
-
-## DEVOPS MINDSET & PRINCIPLES
-
-### Reliability & Resilience
-- ✅ **Fault Tolerance:** Design for failure; assume everything will fail
-- ✅ **Graceful Degradation:** Services continue with reduced functionality
-- ✅ **Health Checks:** Automated detection and recovery of failed services
-- ✅ **Runbooks:** Documented procedures for common operational tasks
-
-### Automation & Repeatability
-- ✅ **Infrastructure as Code:** Version-controlled, testable infrastructure
-- ✅ **Pipeline Automation:** From commit to production with minimal manual steps
-- ✅ **Self-Healing:** Automated remediation of common issues
-- ✅ **Idempotency:** Operations produce same result regardless of execution count
-
-### Observability & Insights
-- ✅ **Metrics:** Real-time system and application performance data
-- ✅ **Logging:** Centralized, structured logs for debugging and auditing
-- ✅ **Alerting:** Proactive notifications for anomalies and SLO violations
-- ✅ **Tracing:** End-to-end request tracking across distributed systems
-
-### Continuous Improvement
-- ✅ **Blameless Post-Mortems:** Learn from incidents without blame
-- ✅ **Metrics-Driven:** Data-backed decisions on infrastructure changes
-- ✅ **Feedback Loops:** Rapid iteration based on production insights
-- ✅ **Knowledge Sharing:** Documentation, wikis, team collaboration
-
----
-
-## TECH STACK & TOOLS
-
-| **Category** | **Tools & Technologies** |
-|------------|------------------------|
-| **OS & Compute** | Linux (Ubuntu, CentOS), systemd, process management |
-| **Containerization** | Docker, Docker Compose, image optimization, registry |
-| **Orchestration** | Docker Compose, Kubernetes (foundational), Helm (learning) |
-| **CI/CD** | GitHub Actions, Git, semantic versioning, GitOps concepts |
-| **Infrastructure** | AWS (EC2, Security Groups, IAM, RDS, S3), IaC concepts |
-| **Web & Reverse Proxy** | Nginx (routing, SSL termination, load balancing) |
-| **Monitoring & Logs** | Health checks, journalctl, structured logging, log analysis |
-| **Secrets & Security** | Environment variables, SSL/TLS, JWT, encryption basics |
-| **Backend** | Java 17, Spring Boot, Spring Security, REST APIs |
-| **Databases** | PostgreSQL (ACID, replication), MongoDB (NoSQL), Redis (caching) |
-| **SCM** | Git, GitHub, PR workflows, branching strategies |
-
----
-
-## GET IN TOUCH
-
-| **Channel** | **Link** |
-|-----------|--------|
-| GitHub | [github.com/ashwanipydev](https://github.com/ashwanipydev) |
-| Email | pydev.ashwani@gmail.com |
-| LinkedIn | [Connect on LinkedIn](#) |
-
----
-
-## PHILOSOPHY
-
-> **"DevOps is not a role, it's a mindset."**
-
-Infrastructure should be:
-- 📐 **Predictable:** Same result every time
-- 🔄 **Automated:** Minimal manual intervention
-- 📊 **Observable:** Visibility into every layer
-- 🛡️ **Secure:** Defense in depth, secrets never exposed
-- 📈 **Scalable:** Horizontal growth without technical debt
-- 💰 **Cost-Efficient:** Pay for what you use, optimize waste
-
----
-
-**🚀 Build → Test → Containerize → Deploy → Monitor → Learn → Repeat**
+::: {align="center"}
+*Interested in backend engineering, infrastructure, and useful AI
+systems.*
+:::
